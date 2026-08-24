@@ -1,6 +1,10 @@
 name: Events Demo 1
 on: 
   push: 
+   branches:
+     - feature-*
+     - dev
+     - master
 jobs:
   job1:
     name: JOB1
